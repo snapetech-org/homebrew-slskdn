@@ -1,5 +1,14 @@
 # Soulseek clients for Homebrew
 
+<p align="center">
+  <a href="https://github.com/snapetech-org/slskdN/releases/latest"><img src="https://img.shields.io/github/v/release/snapetech-org/slskdN?sort=date&amp;label=slskdN%20release&amp;color=007ec6" alt="slskdN application release"></a>
+  <a href="https://github.com/snapetech-org/slskr/releases/latest"><img src="https://img.shields.io/github/v/release/snapetech-org/slskr?sort=date&amp;label=slskR%20release&amp;color=007ec6" alt="slskR application release"></a>
+  <br>
+  <a href="Formula/slskdn.rb"><img src="https://img.shields.io/badge/homebrew-slskdn-007ec6?logo=homebrew&amp;logoColor=white" alt="homebrew slskdn"></a>
+  <a href="Formula/slskr.rb"><img src="https://img.shields.io/badge/homebrew-slskr-007ec6?logo=homebrew&amp;logoColor=white" alt="homebrew slskr"></a>
+  <a href="#install-one-client"><img src="https://img.shields.io/badge/tap-setup-5865f2" alt="tap setup"></a>
+</p>
+
 Install either of two self-hosted clients using a formula from this tap. Each client runs its own daemon and provides a web interface.
 
 | Client | Binaries selected by the formula | Start here |
