@@ -28,7 +28,7 @@ For the Rust client, use `brew install snapetech-org/slskdn/slskr` after tapping
 
 ## First launch and upgrades
 
-Keep the UI private, set unique credentials, and check the download path and shared directories before connecting. Review discovery settings in the guide for your installed version. If testing both clients, separate their ports and writable data.
+Keep the UI private, set unique credentials, and check the download path and shared directories before connecting. Public DHT discovery is enabled by default and may expose the server's public IP address and advertised port to peers. It is not an anonymity feature. Before first launch, set `dht.lan_only: true` to skip public discovery; after launch, use System policies, choose **Save DHT**, and restart if prompted. See the [discovery guide](https://github.com/snapetech-org/slskdN/blob/main/docs/networking/privacy.md). If testing both clients, separate their ports and writable data.
 
 The formula files above specify the exact archive and checksum for each platform. Check those pins when an application release appears ahead of Homebrew. Include your OS, CPU and formula version in [packaging reports](https://github.com/snapetech-org/homebrew-slskdn/issues).
 
